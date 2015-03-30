@@ -14,4 +14,4 @@ k-means-tool -t RAND_FLOAT -p 100000 -c 100 -o <filename>
 -о Имя файла, визуализирующего процесс
 
 Результат работы для псевдослучайных значений координат
-![](https://drive.google.com/file/d/0Bw8tiGb_Cp9kNmFJOURkeDlTM2c/view?usp=sharing)
+![](http://1.bp.blogspot.com/-ycDZgsi7hbw/VRk8zUJ9qmI/AAAAAAAANcQ/kWSVmzdt_9k/s1600/k-means-tool.gif)
